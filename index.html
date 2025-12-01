@@ -1,0 +1,57 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>C/GPA CALCULATOR</title>
+    <link rel="icon" href="favcon.jpg">
+    <link rel="stylesheet" href="https://cdn.jsdelivr.net/npm/bootstrap-icons@1.11.1/font/bootstrap-icons.css">
+    <link rel="stylesheet" href="assets/dist/css/bootstrap.min.css">
+    <link rel="stylesheet" href="style.css">
+</head>
+<body>
+    <div class="container1 ">
+        <h1>C/GPA Calculator</h1>
+        <p>Easily calculate your Semester GPA and overall CGPA</p>
+
+        <button class="addSemesterbtn" onclick="addSemester()">Add Semester +</button>
+
+        <div id="semesterContainer"></div>
+
+        <button id="calculateBtn" class="btn btn-primary">Calculate GPA & CGPA</button>
+        <button id="resetBtn" class="btn btn-danger">Reset All</button>
+
+        <h2 id="cgpaDisplay">CGPA : 0.00</h2>
+        <h2 id="classDisplay"></h2>
+
+        <button id="downloadBtn" class="addSemesterbtn">DOWNLOAD RESULT</button>
+        
+    </div>
+
+    <footer class="screen-only mt-3">
+        
+        © 2025 CGPA Calculator • Built by <code><a href="https://youngsmart-portfolio.kesug.com">Y.Smart</a></code>
+        <div class="mt-2">
+
+            <a href="https://wa.me/2347040458207" target="_blank" class="me-3 text-success icon">
+                <i class="bi bi-whatsapp fs-4"></i></a>
+
+            <a href="https://www.instagram.com/young_smart4045?igsh=MWs0dWwwa2l0bWo2ZA==" target="_blank" class="text-danger me-3 icon github-icon">
+                <i class="bi bi-instagram fs-4"></i></a>
+
+            <a href="https://x.com/Youngsmart4045?t=Mia_OOXou0PSY_Y5TDsgUQ&s=09" target="_blank" class="text-dark me-3 icon ">
+                <i class="bi bi-twitter-x fs-4"></i></a>
+                
+            <a href="https://www.facebook.com/share/1GmFYWqZwS/"
+            target="_blank" class="text-primary me-3 icon">
+            <i class="bi bi-facebook fs-4"></i></a>
+
+            <a href="https://github.com/Youngsmart4045" target="_blank" class="text-dark icon github-icon">
+                <i class="bi bi-github fs-4"></i></a>
+
+        </div>
+    </footer>
+    <script src="script.js"></script>
+    <script src="assets/dist/js/bootstrap.bundle.min.js"></script>
+</body>
+</html>

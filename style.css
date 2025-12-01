@@ -1,0 +1,127 @@
+*{
+    margin: 0;
+    padding: 0;
+}
+
+body{
+    /* background-color: #fff3e4; */
+    justify-content: center;
+    justify-items: center;
+    margin-top: 30px;
+}
+
+.container1{
+    text-align: center;
+    margin-left: 10px;
+    min-height: 83vh;
+}
+
+.container1 h1{
+    font-size: 35px;
+    text-transform: uppercase;
+    color: #0000ff;
+    font-weight: bold;
+}
+
+.container1 .addSemesterbtn{
+    background-color: rgb(110, 110, 110);
+    color: white;
+    font-weight: bold;
+    border: none;
+    padding: 10px;
+    border-radius: 6px;
+    cursor: pointer;
+    margin-bottom: 15px;
+}
+
+.container1 .addSemesterbtn:hover{ background-color: #919191; }
+
+.semesterCount-btn{
+    font-weight: bold;
+    margin-bottom: 15px;
+    border: 1px solid black;
+    padding: 2px 0;
+    width: 40%;
+    border-radius: 5px;
+    margin-left: 40px;
+}
+
+.course-input{
+    width: 120px;
+    padding: 2px 6px;
+    /* border: 1px solid #6c757d; */
+    border-radius: 5px;
+}
+
+.course-input:focus{ box-shadow: none; }
+
+.units-input{
+    width: 60px;
+    padding: 2px 6px;
+    border-radius: 5px;
+}
+
+.units-input:focus{ box-shadow: none; }
+
+.grade-select:focus{ box-shadow: none;}
+
+.gpaDisplay-text{
+    font-size: 20px;
+    font-weight: bold;
+}
+
+footer{
+    text-align: center;
+    background-color: #3d3939;
+    /* background-color: #2b2b2b; */
+    width: 100%;
+    color: white;
+    border-top: 5px solid red;
+    padding-bottom: 30px;
+    padding-top: 8px;
+}
+
+footer code a{
+    font-weight: bold;
+    text-decoration: none;
+    font-size: 18px;
+}
+
+footer code a:hover{ text-decoration: underline;}
+
+.icon{
+    background-color: white;
+    padding: 8px;
+    border-radius: 4px;
+}
+
+.icon:hover{ background-color: transparent;}
+
+/* Normal view */
+.screen-only { display: inline-block; }
+.print-only { display: none; }
+
+/* PDF view */
+@media print {
+
+  .screen-only { display: none !important; }
+  .print-only { display: inline-block !important; }
+
+  button { display: none !important; }
+
+  table {
+    width: 100%;
+    border-collapse: collapse;
+  }
+
+  th, td {
+    border: 1px solid black;
+    padding: 6px;
+    font-size: 15px;
+  }
+
+  .semester {
+    page-break-inside: avoid !important;
+  }
+
+}
